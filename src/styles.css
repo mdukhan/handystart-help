@@ -33,12 +33,10 @@ button:disabled { cursor: not-allowed !important; }
 ::selection { color: #fff; background: #a51f33; }
 
 .topbar { height: 77px; padding: 0 max(30px, calc((100% - var(--container)) / 2)); display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #22262d; background: #090a0d; position: relative; z-index: 3; }
-.university-brand { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-width: 225px; }
-.uh-mark { width: 39px; height: 42px; color: white; background: #e40020; display: flex; flex-direction: column; justify-content: space-between; padding: 4px 5px 3px; flex: 0 0 auto; }
-.uh-mark > span:first-child { font: 600 12px/1 "Manrope", sans-serif; }
-.uh-building { font-size: 15px; line-height: 1; align-self: flex-end; }
-.university-name { color: #eceef1; font: 600 11px/1.1 "Manrope", sans-serif; letter-spacing: -.025em; }
-.university-name small { display: block; color: #81858c; font: 500 6px/1.5 "DM Sans", sans-serif; letter-spacing: .045em; margin-top: 5px; }
+.brand-link { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; min-width: 225px; }
+.bs-mark { width: 39px; height: 39px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 10px; background: linear-gradient(145deg, #388be5, #155db4); color: #fff; font: 800 15px/1 "Manrope", sans-serif; letter-spacing: -.06em; box-shadow: 0 4px 10px rgba(35, 116, 216, .22); }
+.brand-name { color: #193553; font: 700 11px/1.1 "Manrope", sans-serif; letter-spacing: -.025em; }
+.brand-name small { display: block; color: #78889d; font: 600 6px/1.5 "DM Sans", sans-serif; letter-spacing: .08em; margin-top: 5px; }
 .desktop-nav { height: 100%; display: flex; align-items: center; gap: 27px; }
 .nav-link { height: 100%; padding: 2px 0 0; border: 0; border-bottom: 2px solid transparent; background: none; color: #a4a9b1; font-size: 12px; cursor: pointer; transition: color .18s, border-color .18s; }
 .nav-link:hover, .nav-link.active { color: #fff; }
@@ -211,7 +209,7 @@ h1, h2, h3, p { margin-top: 0; }
   .topbar { padding: 0 22px; }
   .desktop-nav { gap: 14px; }
   .nav-link { font-size: 10px; }
-  .university-brand { min-width: 196px; }
+  .brand-link { min-width: 196px; }
   .header-help { min-width: 112px; }
   main { width: calc(100% - 44px); }
   .hero { grid-template-columns: 1.1fr .9fr; }
@@ -225,10 +223,10 @@ h1, h2, h3, p { margin-top: 0; }
 @media (max-width: 650px) {
   html { scroll-padding-top: 16px; }
   .topbar { height: 64px; padding: 0 17px; }
-  .university-brand { min-width: 0; gap: 8px; }
-  .uh-mark { width: 34px; height: 37px; }
-  .university-name { font-size: 10px; }
-  .university-name small { font-size: 5px; margin-top: 4px; }
+  .brand-link { min-width: 0; gap: 8px; }
+  .bs-mark { width: 34px; height: 34px; font-size: 13px; }
+  .brand-name { font-size: 10px; }
+  .brand-name small { font-size: 5px; margin-top: 4px; }
   .desktop-nav { display: none; }
   .header-help { min-width: 0; padding-right: 21px; }
   .header-help > span { font-size: 8px; }
@@ -316,8 +314,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 ::selection { color: #12355f; background: #d7eaff; }
 
 .topbar, .footer { color: #172a45; background: #fff; border-color: #e2eaf3; }
-.university-name { color: #172a45; }
-.university-name small { color: #78889d; }
+.brand-name { color: #172a45; }
+.brand-name small { color: #78889d; }
 .nav-link { color: #52657e; }
 .nav-link:hover, .nav-link.active { color: #176bc1; }
 .nav-link.active { border-bottom-color: #2374d8; }
