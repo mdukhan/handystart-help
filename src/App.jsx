@@ -83,9 +83,9 @@ function Icon({ children, className = "" }) {
 function Header({ active, onNavigate }) {
   return (
     <header className="topbar">
-      <a className="university-brand" href="#start" onClick={() => onNavigate("start")} aria-label="HandyStart Startseite">
-        <span className="uh-mark"><span>UH</span><span className="uh-building">♜</span></span>
-        <span className="university-name">Universität Hamburg<small>DER FORSCHUNG | DER LEHRE | DER BILDUNG</small></span>
+      <a className="brand-link" href="#start" onClick={() => onNavigate("start")} aria-label="HandyStart Startseite">
+        <span className="bs-mark" aria-hidden="true">BS</span>
+        <span className="brand-name">HandyStart<small>DEIN DIGITALER WEGWEISER</small></span>
       </a>
       <nav className="desktop-nav" aria-label="Hauptnavigation">
         {navigation.map((item) => (
@@ -317,7 +317,7 @@ function App() {
 
       </main>
       <footer className="footer">
-        <a className="university-brand footer-brand" href="#start" onClick={() => navigate("start")}><span className="uh-mark"><span>UH</span><span className="uh-building">♜</span></span><span className="university-name">Universität Hamburg<small>DER FORSCHUNG | DER LEHRE | DER BILDUNG</small></span></a>
+        <a className="brand-link footer-brand" href="#start" onClick={() => navigate("start")}><span className="bs-mark" aria-hidden="true">BS</span><span className="brand-name">HandyStart<small>DEIN DIGITALER WEGWEISER</small></span></a>
         <span>HandyStart · Gut ankommen, ganz einfach.</span>
         <span className="footer-note">Ein digitales Beispielprojekt</span>
       </footer>
